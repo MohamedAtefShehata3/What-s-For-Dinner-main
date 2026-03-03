@@ -34,7 +34,7 @@ You only need a modern web browser (like Chrome, Firefox, or Edge).
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/whats-for-dinner.git] (https://github.com/MohamedMahmoudHasan/What-s-For-Dinner.git)
+    git clone [https://github.com/YOUR_USERNAME/whats-for-dinner.git] (https://github.com/MohamedAtefShehata3/What-s-For-Dinner.git)
     ```
 2.  **Navigate to the project directory:**
     ```bash
